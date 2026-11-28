@@ -1,4 +1,4 @@
-<c:grid-row gutter="2">
+<c:grid-row>
   <c:grid-col col="9-md">
     <c:card>
       <c:card-body>
@@ -27,7 +27,7 @@
   </c:grid-col>
   <c:grid-col col="3-md">
     <c:card margin="bottom-2">
-      <c:card-header tag="h5" t:content="image" />
+      <c:card-header tag="h6" t:content="image" />
       <c:card-body>
         <c:div flex="justify-content:center">
           <c:img src="dobo:/attachment/SumbaUser/<%= form.id %>/profile/main.png?notfound=sumba.asset:/user-profile.png" responsive rounded />
@@ -35,7 +35,7 @@
       </c:card-body>
     </c:card>
     <c:card>
-      <c:card-header tag="h5" t:content="more" />
+      <c:card-header tag="h6" t:content="more" />
       <c:list type="group" hover>
         <c:list-item href="sumba:/your-stuff/profile/edit" t:content="updateProfile" />
         <c:list-item t:content="displayApiKey" target="api-key-modal"/>
