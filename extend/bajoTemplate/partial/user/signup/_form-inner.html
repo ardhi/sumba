@@ -1,0 +1,9 @@
+<c:form button reset-validation referer>
+  <c:form-input name="username" label-floating />
+  <c:form-password name="password" col="6-lg" label-floating />
+  <c:form-password name="verifyPassword" col="6-lg" label-floating />
+  <c:form-input type="email" name="email" label-floating />
+  <c:form-input name="firstName" col="6-lg" label-floating />
+  <c:form-input name="lastName" col="6-lg" label-floating />
+  <c:form-check wrapper-class="text-start" name="agree" col="12" value="true" t:label="agreeToTerm%s%s|<%= _routePath('sumba:/info/terms-conditions') %>|termsConditions" />
+</c:form>

@@ -2,6 +2,7 @@
 
 ## 2026-11-29
 
+- [2.53.2] Minor updates on templates & partials
 - [2.53.1] Bug fix in templates
 
 ## 2026-11-28
