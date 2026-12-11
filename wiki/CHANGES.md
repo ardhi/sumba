@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-12
+
+- [2.53.4] Bug fix in `hook.js`
+
 ## 2026-12-11
 
 - [2.53.3] Bug fix in `siteId` auto query handling
