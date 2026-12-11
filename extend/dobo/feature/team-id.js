@@ -1,10 +1,12 @@
 async function teamId (opts = {}) {
+  opts.strict = opts.strict ?? true
   return {
     properties: [{
       name: 'teamId',
       type: 'string',
       maxLength: 50,
       required: true,
+      strict: opts.strict,
       ref: {
         site: {
           model: 'SumbaSite',

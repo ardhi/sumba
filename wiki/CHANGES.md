@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-11
+
+- [2.53.3] Bug fix in `siteId` auto query handling
+
 ## 2026-11-29
 
 - [2.53.2] Minor updates on templates & partials

@@ -1580,7 +1580,11 @@ async function factory (pkgName) {
         filter.query = q
         return
       }
-      if (hasSiteId) q.$and.push({ siteId: req.site.id + '' })
+      if (hasSiteId) {
+        const prop = model.properties.find(p => p.name === 'siteId') ?? { strict: true }
+        if (prop.strict) q.$and.push({ siteId: req.site.id + '' })
+        else q.$and.push({ $or: [{ siteId: { $eq: null } }, { siteId: req.site.id + '' }] })
+      }
       if (aliases.includes('administrator') && (get(req, 'site.alias') === 'default')) {
         filter.query = q
         return
@@ -1614,8 +1618,14 @@ async function factory (pkgName) {
       }
 
       if (hasTeamId) {
-        if (hasUserId) q.$and.push({ $or: [condTeamId, condUserId] })
-        else q.$and.push(condTeamId)
+        const prop = model.properties.find(p => p.name === 'teamId') ?? { strict: true }
+        if (prop.strict) {
+          if (hasUserId) q.$and.push({ $or: [condTeamId, condUserId] })
+          else q.$and.push(condTeamId)
+        } else {
+          if (hasUserId) q.$and.push({ $or: [condTeamId, condUserId, { teamId: { $eq: null } }] })
+          else q.$and.push({ $or: [condTeamId, { teamId: { $eq: null } }] })
+        }
       } else if (hasUserId) q.$and.push(condUserId)
 
       if (!aliases.includes('administrator')) {
