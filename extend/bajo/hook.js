@@ -216,7 +216,7 @@ async function hook () {
         items.push({ icon: 'key', 't:tooltip': 'forgotPassword', href: routePath('sumba:/user/forgot-password'), bottom: true })
         items.push({ icon: 'personAdd', 't:tooltip': 'newUserSignup', href: routePath('sumba:/user/signup'), bottom: true })
       }
-      locals.sidebar.push(...items)
+      // locals.sidebar.push(...items)
     }
   }, {
     level: 10,
