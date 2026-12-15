@@ -1,6 +1,6 @@
 <c:modal id="api-key-modal" t:title="apiKey" size="lg">
   <pre><code id="api-key"><%= form.apiKey %></code></pre>
-  <c:div flex="justify-content:between align-items:center" margin="top-3">
+  <c:div flex="justify-content:between align-items:center" margin="top:3">
     <c:a icon="arrowsRepeat" href="sumba:/your-stuff/reset-api-key" t:content="reset" />
     <div>
       <c:btn color="primary" x-data @click="await wbs.copyToClipboard('#api-key', true)" t:content="copyClipboard" />
