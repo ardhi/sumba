@@ -108,7 +108,7 @@ async function factory (pkgName) {
         const user = await getModel('SumbaUser').findOneRecord({ query: { username: 'admin', siteId: site.id + '' } }, { noMagic: true })
         this.config.xSiteAdmins.push(`${site.alias}:${user.username}`)
       }
-      startInterval(this.execDownload, this.config.queue.intvDur, 'download')
+      startInterval(this.execDownload, this.config.queue.intvDur, { lockFile: 'download', scope: this })
     }
 
     /**
@@ -608,7 +608,7 @@ async function factory (pkgName) {
       const rec = await model.findOneRecord({ query }, { noMagic: true, dataOnly: true })
       if (isEmpty(rec)) return
       const opts = { payload: { data: rec.jobQueue.payload.data } }
-      opts.payload.data.file = rec.file
+      opts.payload.data.file = `${this.downloadDir}/${rec.file}`
       try {
         await model.updateRecord(rec.id, { status: 'PROCESSING' })
         rec.jobQueue.result = await callHandler(rec.jobQueue.worker, opts)
