@@ -258,7 +258,7 @@ async function factory (pkgName) {
       const items = [{
         title: 'manageSite',
         children: [
-          { title: 'siteProfile', href: `waibuAdmin:/${prefix}/site` },
+          { title: 'siteProfile', href: `waibuAdmin:/${prefix}/site/profile` },
           { title: 'manageSiteSetting', href: `waibuAdmin:/${prefix}/site-setting/:action`, params }
         ]
       }, {
@@ -269,7 +269,7 @@ async function factory (pkgName) {
           { title: 'manageTeam', href: `waibuAdmin:/${prefix}/team/:action`, params },
           { title: 'manageTeamUser', href: `waibuAdmin:/${prefix}/team-user/:action`, params },
           { title: 'manageTeamSetting', href: `waibuAdmin:/${prefix}/team-setting/:action`, params },
-          { title: 'resetUserPassword', href: `waibuAdmin:/${prefix}/reset-user-password` }
+          { title: 'resetUserPassword', href: `waibuAdmin:/${prefix}/site/reset-user-password` }
         ]
       }, {
         title: 'permissionGuard',

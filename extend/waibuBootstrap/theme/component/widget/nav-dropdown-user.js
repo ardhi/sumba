@@ -1,7 +1,7 @@
 async function navDropdownUser () {
   return class NavDropdownUser extends this.app.baseClass.MpaWidget {
     build = async () => {
-      const { has, omit, find, filter } = this.app.lib._
+      const { has, omit, find, filter, isString } = this.app.lib._
       const { routePath } = this.app.waibu
       const { req } = this.component
       const icon = this.component.req.iconset ? await this.component.buildTag({ tag: 'icon', attr: { name: 'person' } }) : ''
@@ -54,7 +54,20 @@ async function navDropdownUser () {
         }
       }
       this.params.noTag = true
-      this.params.html = await this.component.buildTag({ tag: 'navItem', attr, html: html.join('\n'), noEscape: true })
+      const userHtnl = await this.component.buildTag({ tag: 'navItem', attr, html: html.join('\n'), noEscape: true })
+      let adminLink = ''
+      if (req.user && req.user.isAdmin && !this.params.attr.noAdminLink) {
+        let icon = ''
+        if (isString(this.params.attr.adminLinkIcon)) icon = `icon="${this.params.attr.adminLinkIcon}"`
+        else if (this.params.attr.adminLinkIcon === true) icon = 'icon="lock"'
+        let size = ''
+        if (isString(this.params.attr.adminLinkSize)) size = `btn-size="${this.params.attr.adminLinkSize}" flex="align-items:center"`
+        let color = 'danger'
+        if (isString(this.params.attr.adminLinkColor)) color = this.params.attr.adminLinkColor
+        const cmp = `<c:nav-item href="waibuAdmin:/" t:content="waibuAdmin" ${icon} btn-color="${color}" ${size} />`
+        adminLink = await this.component.buildSentence(cmp)
+      }
+      this.params.html = `${adminLink}${userHtnl}`
     }
   }
 }

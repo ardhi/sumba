@@ -3,10 +3,10 @@ async function user ({ req } = {}) {
   const { routePath } = this.app.waibu
   const details = {
     layout: [
-      { name: 'meta', fields: ['id:3', 'createdAt:3', 'updatedAt:3', 'status:3'] },
-      { name: 'account', fields: ['username:3', 'email:3', 'provider:3', 'password:3', 'firstName:3', 'lastName:3', 'apiKey:6'] },
-      { name: 'address', fields: ['address1:12', 'address2:12', 'city:6-md 8-sm', 'zipCode:2-md 4-sm', 'provinceState:4-md', 'country:6-md', 'phone:6-md', 'website:12'] },
-      { name: 'socialMedia', fields: ['socX:3-md 6-sm', 'socInstagram:3-md 6-sm', 'socFacebook:3-md 6-sm', 'socLinkedIn:3-md 6-sm'] }
+      { name: 'meta', fields: ['id:3-lg 6', 'createdAt:3-lg 6', 'updatedAt:3-lg 6', 'status:3-lg 6'] },
+      { name: 'account', fields: ['username:3-lg 6', 'email:3-lg 6', 'provider:3-lg 6', 'password:3-lg 6', 'firstName:3-lg 6', 'lastName:3-lg 6', 'apiKey:6-lg 12'] },
+      { name: 'address', fields: ['address1:12', 'address2:12', 'city:6', 'zipCode:2-lg 3', 'provinceState:4-lg 3', 'country:6', 'phone:6', 'website:12'] },
+      { name: 'socialMedia', fields: ['socX:3-lg 6', 'socInstagram:3-lg 6', 'socFacebook:3-lg 6', 'socLinkedIn:3-lg 6'] }
     ],
     forceVisible: ['password', 'token'],
     format: {

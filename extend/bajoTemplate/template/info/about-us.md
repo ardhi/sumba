@@ -1,7 +1,8 @@
 ---
-layout: sumba.layout:/info.html
 t:title: aboutUs
 ---
+<!-- include sumba.partial:/layout/breadcrumb.html -->
+
 Dolore aliqua excepteur consequat sint anim eiusmod aliqua ex in. Consequat velit officia ipsum ut proident magna laborum aliqua irure quis tempor dolor. Lorem duis duis sint adipisicing do in mollit cillum proident nisi adipisicing dolor. Excepteur mollit eu cillum aute aliquip laboris incididunt officia dolore qui quis cupidatat anim amet. Voluptate labore consequat esse culpa ea. Aliqua cupidatat excepteur non laborum enim minim.
 
 Non nostrud do labore pariatur voluptate nisi labore elit dolor Lorem enim nostrud mollit consequat. In enim laboris qui minim Lorem nulla elit non ad est. Deserunt ut et tempor laboris id id veniam in id aliqua voluptate id. Veniam fugiat eiusmod sint amet in id fugiat exercitation anim.

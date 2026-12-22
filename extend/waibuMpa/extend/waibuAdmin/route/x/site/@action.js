@@ -1,6 +1,6 @@
 const action = {
   method: ['GET', 'POST'],
-  title: 'manageAllSite',
+  title: 'manageAllSites',
   xSite: true,
   handler: async function (req, reply) {
     const { importModule } = this.app.bajo

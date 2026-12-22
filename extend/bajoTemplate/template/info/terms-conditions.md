@@ -1,7 +1,8 @@
 ---
-layout: sumba.layout:/info.html
 t:title: termsConditions
 ---
+<!-- include sumba.partial:/layout/breadcrumb.html -->
+
 Last updated: January 31, 2025
 
 Please read these terms and conditions carefully before using Our Service.

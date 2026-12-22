@@ -1,7 +1,8 @@
 ---
-layout: sumba.layout:/info.html
 t:title: cookiePolicy
 ---
+<!-- include sumba.partial:/layout/breadcrumb.html -->
+
 Last updated: January 31, 2025
 
 This Cookies Policy explains what Cookies are and how We use them. You should read this policy so You can understand what type of cookies We use, or the information We collect using Cookies and how that information is used.
