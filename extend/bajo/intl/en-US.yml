@@ -4,7 +4,7 @@ userInactive: User is inactive or temporarily disabled
 invalidToken: Invalid token or token is expired
 unknownUsername: Unknown username
 invalidPassword: Invalid password
-unknownSite: Unknown site or site is not configured yet
+unknownSite%s: Unknown site or site is not configured yet '%s'
 siteInactiveInfo: This site is currently inactive or disabled. Please contact your admin, thanks!
 noAuthMethod: No authentication method found. Please contact your admin immediately!
 invalidAuthMethod%s: Invalid authentication method '%s'

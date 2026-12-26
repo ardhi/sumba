@@ -4,7 +4,7 @@ userInactive: Pengguna sedang tidak aktif atau sedang ditangguhkan secara tempor
 invalidToken: Token tidak valid atau token telah kadaluarsa
 unknownUsername: Nama pengguna tidak dikenal
 invalidPassword: Kata kunci tidak valid
-unknownSite: Situs tidak dikenal atau situs ini belum dikonfigurasikan dengan benar
+unknownSite%s: Situs tidak dikenal atau situs ini belum dikonfigurasikan dengan benar '%s'
 siteInactiveInfo: Situs sedang tidak aktif atau sedang ditangguhkan. Silahkan hubungi admin Anda segera!
 noAuthMethod: Tidak ditemukan metode otentikasi satupun. Silahkan hubungi admin Anda segera!
 invalidAuthMethod%s: Metode otentikasi '%s' tidak valid

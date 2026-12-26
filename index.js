@@ -1262,7 +1262,7 @@ async function factory (pkgName) {
           query = { alias: this.config.multiSite.catchAll === true ? 'default' : this.config.multiSite.catchAll }
           row = await this.app.dobo.getModel('SumbaSite').findOneRecord({ query }, { noHook: true })
         }
-        if (!row) throw this.error('unknownSite')
+        if (!row) throw this.error('unknownSite%s', input)
       }
       if (row.status !== 'ACTIVE') throw this.error('siteInactiveInfo')
       site = omit(row, omitted)
