@@ -260,14 +260,13 @@ async function hook () {
       ctx.decorateRequest('user', null)
     }
   }, {
-    level: 10,
+    level: 9,
     name: 'waibu:preParsing',
     handler: async function (req, reply) {
-      const { get } = this.app.lib._
       const { getHostname, checkRoute } = this.app.waibu
       req.site = await this.getSite(getHostname(req))
       await checkRoute(req)
-      if (get(req, 'routeOptions.config.webApp') !== 'waibuMpa') return
+      // if (get(req, 'routeOptions.config.webApp') !== 'waibuMpa') return
     }
   }, {
     name: 'waibu:beforeStart',
