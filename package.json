@@ -1,6 +1,6 @@
 {
   "name": "sumba",
-  "version": "2.55.4",
+  "version": "2.55.6",
   "description": "Biz Suite for Bajo Framework",
   "main": "index.js",
   "scripts": {
