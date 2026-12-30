@@ -30,7 +30,7 @@ const manageSite = {
                 disabled: true
               },
               wdbBtnEdit: {
-                href: 'waibuAdmin:/site/site?edit=true'
+                href: 'waibuAdmin:/site/site/profile?edit=true'
               }
             }
           },
@@ -46,7 +46,7 @@ const manageSite = {
                 disabled: true
               },
               wdbBtnDetails: {
-                href: 'waibuAdmin:/site/site'
+                href: 'waibuAdmin:/site/site/profile'
               }
             },
             readonly: ['id', 'createdAt', 'updatedAt']
